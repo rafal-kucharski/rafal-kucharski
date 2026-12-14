@@ -21,4 +21,4 @@ PHP, Symfony, API Platform, Laravel, Doctrine, GraphQL, PostgreSQL, MySQL, Rabbi
 
 ## Contact
 
-[sztoscode.dev](https://sztoscode.dev) · [CV (PDF)](https://sztoscode.dev/rafal-kucharski-cv-en.pdf) · [LinkedIn](https://www.linkedin.com/in/kucharski-rafal/)
+[sztoscode.dev](https://sztoscode.dev/en) · [CV (PDF)](https://sztoscode.dev/rafal-kucharski-cv-en.pdf) · [LinkedIn](https://www.linkedin.com/in/kucharski-rafal/)
